@@ -1,0 +1,23 @@
+# --- Dataset y Fotos Locales ---
+dataset/
+images/
+mis_fotos/
+pruebas/
+referencia_razas/
+
+# --- Archivos Pesados y Binarios ---
+*.onnx.data
+*.zip
+*.rar
+
+# --- Python y Caché ---
+venv/
+.env
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Jupyter y Sistema ---
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
